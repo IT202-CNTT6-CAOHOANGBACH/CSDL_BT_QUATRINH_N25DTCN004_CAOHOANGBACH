@@ -1,3 +1,6 @@
+CREATE DATABASE N25DTCN004;
+USE  N25DTCN004;
+
 CREATE TABLE departments(
    department_id INT PRIMARY KEY,
    department_name VARCHAR(50)
